@@ -1,6 +1,7 @@
 import React from 'react';
 import ReactDOM from 'react-dom/client';
 import { BrowserRouter, NavLink, Route, Routes, Link } from 'react-router-dom';
+import PixelSnow from './PixelSnow';
 import './styles.css';
 
 const events = [
@@ -73,6 +74,20 @@ function Countdown() {
 function Home() {
   return <main>
     <section className="hero zone">
+      <PixelSnow
+        className="hero-pixel-snow"
+        color="#ffffff"
+        variant="snowflake"
+        density={0.55}
+        speed={1}
+        wind={0.25}
+        flakeSize={0.3}
+        pixelSize={2}
+        glow={0.8}
+        mouseInteraction={false}
+        sway={0.45}
+        depth={0.35}
+      />
       <div className="stars" /><PixelRobot />
       <div className="hero-copy">
         <p className="eyebrow">RVITM PRESENTS · ANNUAL TECH FEST</p>
@@ -107,7 +122,7 @@ function Home() {
 }
 
 function Events() {
-  return <main className="inner-page"><section className="page-head"><p class="eyebrow">POSTER WALL</p><h1>EVENTS</h1><p>All 19 events are sold out. Registration is closed.</p></section>
+  return  <main className="inner-page"> <section className="page-head"><p class="eyebrow">POSTER WALL</p><h1>EVENTS</h1><p>All 19 events are sold out. Registration is closed.</p></section>
     <section className="poster-grid">{events.map(([number, name, category]) =>
       <article className="poster-card" key={name}><div className="poster-art"><span>{name.slice(0, 1)}</span><i>★</i></div><div className="poster-meta"><small>LEVEL {number}</small><h2>{name}</h2><p>{category} · Sold out</p></div></article>)}</section>
   </main>;
