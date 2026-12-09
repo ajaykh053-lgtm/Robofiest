@@ -1,0 +1,6 @@
+{
+  "name": "ROBOFIESTA'26 — Official Robotics & Tech Fest",
+  "description": "Official 3D robotics command-center portal for ROBOFIESTA'26 at RV Institute of Technology and Management, Bengaluru. Explore 19 events, view the schedule, and register.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
